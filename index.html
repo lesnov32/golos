@@ -1,0 +1,14 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Я был там — анонимная поддержка</title>
+<link rel=stylesheet href="style.css">
+<header><div class="wrap row"><a class="brand" href="#"><i data-lucide="audio-lines"></i>Я был там</a><nav><a href="#stories">Истории</a><button onclick="about()">Как это работает</button><button onclick="studio()">Хочу помочь</button></nav><button class="outline" onclick="inbox()"><i data-lucide="messages-square"></i>Мои диалоги</button><button class="menu" aria-label="Меню" onclick="document.querySelector('nav').classList.toggle('open')"><i data-lucide="menu"></i></button></div></header>
+<main><section><div class=wrap>
+<h1>Я был там.<br><em>И я смог выйти.</em></h1>
+<p>Здесь тебя поймут люди, которые сами прошли через алкогольную зависимость. Послушай их истории и напиши тому, кому хочется довериться.</p>
+<div class=actions><a class=solid href="#stories"><i data-lucide="headphones"></i>Слушать истории</a><button class=outline onclick="helpNow()"><i data-lucide="heart"></i>Мне сейчас тяжело</button></div>
+<small><i data-lucide="lock-keyhole"></i>Анонимно <b>·</b> Бесплатно <b>·</b> Без регистрации</small>
+</div></section>
+<div class=wrap id=stories><div class=row><h2>Истории наставников</h2><label><i data-lucide="sliders-horizontal"></i><select aria-label="Тема" id=topic><option>Все темы</option><option>Первый шаг</option><option>Чувство стыда</option><option>После срыва</option></select></label></div>
+<div id=cards></div><p class=note>Демонстрационная версия. Истории вымышлены, голоса синтезированы. Сообщения никому не отправляются.</p></div></main>
+<footer class="wrap row"><button onclick="about()">О проекте</button><button onclick="studio()">Кабинет наставника</button><button onclick="helpNow()">Срочная помощь</button></footer>
+<dialog id=modal><button class=close aria-label="Закрыть" onclick="modal.close()">×</button><div id=bodybox></div></dialog>
+<script src="icons.js"></script><script src="data.js"></script><script src="app.js"></script></html>
